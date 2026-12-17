@@ -14,9 +14,6 @@ How to use:
 
   If you want to mess around with the source code download the BinaryConverter.java file.
 
-
-Future Goals:
-  
-  Add a GUI for those who don't like using the command line.
+I have since added a UI using Springboot and React.
 
 HAPPY CONVERTING!!!
