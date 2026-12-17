@@ -32,7 +32,8 @@ public class BinaryCOnverter {
      * @return the value of the binary string as a number
      */
     public static String toDecimal(String binNum) {
-        char[] chars = binNum.toCharArray();
+        String revString = reverseString(binNum);
+        char[] chars = revString.toCharArray();
         double finalNumber = 0;
         for (int i = 0; i < chars.length; i++) {
             if (chars[i] == '1') {
@@ -46,7 +47,8 @@ public class BinaryCOnverter {
             }
 
         }
-        return String.valueOf(finalNumber);
+        int wholeNumber = (int) finalNumber;
+        return String.valueOf(wholeNumber);
     }
 
     /** helper function, takes a string and reverses its characters.
@@ -122,8 +124,9 @@ public class BinaryCOnverter {
             else {
                 System.out.println("Invalid Response! Please try again.");
             }
-            input.close();
+            
         }
+        input.close();
 
     }
 

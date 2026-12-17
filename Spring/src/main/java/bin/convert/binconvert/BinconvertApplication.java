@@ -47,7 +47,7 @@ public class BinconvertApplication {
 
         else if ("base10".equalsIgnoreCase(toFmt)) {
             String newVal = BinaryCOnverter.toDecimal(input);
-            return String.valueOf(newVal);
+            return newVal;
         }
 
         else if ("binary".equalsIgnoreCase(toFmt) || "decimal".equalsIgnoreCase(toFmt) || "deciaml".equalsIgnoreCase(toFmt)) {
